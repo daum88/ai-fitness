@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "source": "Aggregated normative heuristics + common gym standards",
+    "units": "kg",
+    "bodyweightBuckets": ["50-59", "60-69", "70-79", "80-89", "90-99", "100-109"],
+    "levels": ["novice", "intermediate", "advanced", "elite"],
+    "last_updated": "2025-08-11"
+  },
+  "lifts": {
+    "bench_press": {
+      "male": {
+        "60-69": {"novice": 45, "intermediate": 70, "advanced": 95, "elite": 120},
+        "70-79": {"novice": 55, "intermediate": 80, "advanced": 105, "elite": 130},
+        "80-89": {"novice": 60, "intermediate": 90, "advanced": 115, "elite": 145},
+        "90-99": {"novice": 65, "intermediate": 95, "advanced": 125, "elite": 155}
+      },
+      "female": {
+        "60-69": {"novice": 20, "intermediate": 35, "advanced": 50, "elite": 65},
+        "70-79": {"novice": 25, "intermediate": 40, "advanced": 55, "elite": 70},
+        "80-89": {"novice": 27, "intermediate": 43, "advanced": 58, "elite": 73}
+      }
+    },
+    "squat": {
+      "male": {
+        "60-69": {"novice": 65, "intermediate": 100, "advanced": 140, "elite": 180},
+        "70-79": {"novice": 80, "intermediate": 120, "advanced": 160, "elite": 200},
+        "80-89": {"novice": 90, "intermediate": 140, "advanced": 180, "elite": 220}
+      },
+      "female": {
+        "60-69": {"novice": 35, "intermediate": 60, "advanced": 85, "elite": 110},
+        "70-79": {"novice": 40, "intermediate": 70, "advanced": 95, "elite": 120},
+        "80-89": {"novice": 45, "intermediate": 75, "advanced": 100, "elite": 125}
+      }
+    },
+    "deadlift": {
+      "male": {
+        "60-69": {"novice": 80, "intermediate": 120, "advanced": 170, "elite": 220},
+        "70-79": {"novice": 95, "intermediate": 140, "advanced": 190, "elite": 240},
+        "80-89": {"novice": 105, "intermediate": 160, "advanced": 210, "elite": 260}
+      },
+      "female": {
+        "60-69": {"novice": 45, "intermediate": 75, "advanced": 105, "elite": 135},
+        "70-79": {"novice": 50, "intermediate": 85, "advanced": 115, "elite": 145},
+        "80-89": {"novice": 55, "intermediate": 90, "advanced": 120, "elite": 150}
+      }
+    },
+    "overhead_press": {
+      "male": {
+        "60-69": {"novice": 30, "intermediate": 45, "advanced": 60, "elite": 75},
+        "70-79": {"novice": 35, "intermediate": 50, "advanced": 65, "elite": 80},
+        "80-89": {"novice": 37, "intermediate": 55, "advanced": 70, "elite": 85}
+      },
+      "female": {
+        "60-69": {"novice": 15, "intermediate": 25, "advanced": 32, "elite": 40},
+        "70-79": {"novice": 17, "intermediate": 27, "advanced": 35, "elite": 42},
+        "80-89": {"novice": 18, "intermediate": 29, "advanced": 37, "elite": 45}
+      }
+    }
+  },
+  "muscle_groups": {
+    "upper_push": ["bench_press", "overhead_press"],
+    "upper_pull": ["barbell_row", "pull_up"],
+    "legs": ["squat", "deadlift"],
+    "total_body": ["deadlift", "squat", "bench_press", "overhead_press"]
+  }
+}

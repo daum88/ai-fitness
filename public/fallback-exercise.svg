@@ -1,0 +1,29 @@
+<!-- This is a placeholder SVG for exercise fallback -->
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <rect x="10" y="10" width="180" height="180" fill="none" stroke="#FFD700" stroke-width="2" rx="10"/>
+  
+  <!-- Dumbbell icon -->
+  <g transform="translate(100,100)">
+    <!-- Bar -->
+    <rect x="-30" y="-3" width="60" height="6" fill="#FFD700"/>
+    
+    <!-- Left weight -->
+    <rect x="-40" y="-15" width="15" height="30" fill="#FFD700" rx="3"/>
+    <rect x="-42" y="-12" width="19" height="24" fill="#FFD700" rx="2"/>
+    
+    <!-- Right weight -->
+    <rect x="25" y="-15" width="15" height="30" fill="#FFD700" rx="3"/>
+    <rect x="23" y="-12" width="19" height="24" fill="#FFD700" rx="2"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="100" y="150" text-anchor="middle" fill="#FFD700" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Exercise Image</text>
+  <text x="100" y="170" text-anchor="middle" fill="#888" font-family="Arial, sans-serif" font-size="12">Not Available</text>
+</svg>
